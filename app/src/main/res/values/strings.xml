@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SkillSwap</string>
+    <string-array name="user_roles">
+        <item>Student</item>
+        <item>Trainer</item>
+    </string-array>
+</resources>
